@@ -174,7 +174,7 @@ function DashboardMap({ selectedPolygon, selectedSeason, selectedYear, loadReque
         }}
       >
         <Typography variant="body2" sx={{ fontWeight: 500, color: "black" }}>
-          ⚠ Labels are large files and may take 1–2 minutes to load after selecting season and location.
+          ⚠ Labels are large files and may take 1–2 minutes to load after selecting season and location. Please ignore the Google Maps warning, this is a research preview.
         </Typography>
       </Box>
 
